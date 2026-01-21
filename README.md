@@ -74,3 +74,43 @@ This output is designed to be **recruiter-friendly and explainable**.
 ---
 
 ## 📁 Project Structure
+resume-screening-ml-system/
+│
+├── resumes/
+│ ├── resume_1.txt
+│ ├── resume_2.txt
+│ ├── resume_3.txt
+│ └── job_description.txt
+│
+├── Resume_Screening.ipynb
+└── README.md
+
+---
+
+## ✅ Key Learnings
+- Practical NLP for real business problems
+- Resume parsing and ATS logic
+- Text similarity modeling
+- Decision-support ML systems
+- Explainable AI for non-technical users
+
+---
+
+## 🚀 Future Improvements
+- PDF resume support
+- Skill weighting based on role importance
+- Visual dashboards for recruiters
+- Integration with databases or web apps
+
+---
+
+## 🏁 Conclusion
+This project demonstrates a real-world application of NLP and ML in HR-tech.
+It provides an automated, scalable, and explainable solution for resume screening
+and candidate shortlisting.
+
+---
+
+## 👤 Author
+**Vindhya Verma**  
+
